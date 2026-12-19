@@ -16,7 +16,9 @@ Client-side, deterministic 30-day Monte Carlo simulation and route-compliance en
 - `npx vite build`
 
 ## Live Demo
-- Add your deployed Vercel / Cloudflare Pages / GitHub Pages URL here once connected.
+- **Sandbox:** https://ineffable-92.github.io/audit-sandbox-repo/
+- **Smoke Check (`day29_slip`, `Delay Mean: 8d`):** 113.9 ms off-main-thread Web Worker run — `Critical SKUs: 15`, `Pipeline Cash Δ: 3,149,196 QAR`, `Signed WC Δ: 3,385,590 QAR`, `SKU-01 Realized Margin: -70.7%`, `SKU-01 Delayed >30d: 6000`, `SKU-02 Blocked Gain: 0 QAR`.
 
-## Repo URL
-https://ineffable-92.github.io/audit-sandbox-repo/
+## Why This Exists (Portfolio Value)
+- **Auditability over feature theater:** Frozen `v3.2` deterministic math core, adversarial tests, and [`POSTMORTEM.md`](./POSTMORTEM.md) documenting the `v3.1` → `v3.2` accounting fixes.
+- **Systems & CI hygiene:** Non-blocking Web Worker with a `requestId` stale-run guard, plus a GitHub Actions SHA-256 tarball-fetch workaround to deploy static `dist/` at zero hosting cost.
